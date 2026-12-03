@@ -10,4 +10,5 @@ Develop a python code that integrates multiple AI tool by interacting with their
 
 The aim is to understand how to request help from AI tools for tasks like writing Python code, integrating with APIs, comparing outputs, and generating actionable insights.
 
-Result: Exp No.6 Development of Python code compatible with multiple AI Tools.pdf
+Result:
+https://github.com/user-attachments/files/26233246/Exp.No.6.Development.of.Python.code.compatible.with.multiple.AI.Tools.pdf
